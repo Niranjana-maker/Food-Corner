@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Order</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <h1>Edit Customer Order</h1>
+
+    <form method="POST">
+        <label>Customer Name:</label>
+        <input type="text" name="customer_name" value="{{ order.customer_name }}">
+
+        <br><br>
+
+        <label>Phone:</label>
+        <input type="text" name="phone" value="{{ order.phone }}">
+
+        <br><br>
+
+        <label>Food:</label>
+        <input type="text" name="food_name" value="{{ order.food_name }}">
+
+        <br><br>
+
+        <label>Quantity:</label>
+        <input type="number" name="quantity" value="{{ order.quantity }}">
+
+        <br><br>
+
+        <label>Total Price:</label>
+        <input type="number" name="total_price" value="{{ order.total_price }}">
+
+        <br><br>
+
+        <button type="submit">Update Order</button>
+    </form>
+
+</body>
+</html>

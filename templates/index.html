@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant MenuWebsite</title>
+   <link rel="stylesheet" href="/static/style.css">
+<script src="/static/script.js" defer></script>
+</head>
+
+<body>
+
+<div class="intro">
+    <h1>Food Corner</h1>
+    <p><i>Welcome to our restaurant! We serve delicious food at affordable prices.</i></p>
+</div>
+
+<h2>Our Menu</h2>
+
+<div class="menu">
+
+    <div class="food" data-name="Biriyani" data-price="150">
+        <h3>Biriyani</h3>
+        <img src="/static/images/biriyani.jpg" alt="Biriyani">
+        <p>₹150</p>
+        <label>Quantity:</label>
+        <input type="number" class="quantity" min="1" value="1">
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="food" data-name="Fried Rice" data-price="100">
+        <h3>Fried Rice</h3>
+        <img src="/static/images/friedrice.webp" alt="Fried Rice">
+        <p>₹100</p>
+        <label>Quantity:</label>
+        <input type="number" class="quantity" min="1" value="1">
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="food" data-name="Shawarma" data-price="80">
+        <h3>Shawarma</h3>
+        <img src="/static/images/shawarma.jpg" alt="Shawarma">
+        <p>₹80</p>
+        <label>Quantity:</label>
+        <input type="number" class="quantity" min="1" value="1">
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="food" data-name="Chicken Noodles" data-price="120">
+        <h3>Chicken Noodles</h3>
+        <img src="/static/images/noodles.jpg" alt="Chicken Noodles">
+        <p>₹120</p>
+        <label>Quantity:</label>
+        <input type="number" class="quantity" min="1" value="1">
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="food" data-name="Alfaham" data-price="180">
+        <h3>Alfaham</h3>
+        <img src="/static/images/alfahm.webp" alt="Alfaham">
+        <p>₹180</p>
+        <label>Quantity:</label>
+        <input type="number" class="quantity" min="1" value="1">
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="food" data-name="Burger" data-price="90">
+        <h3>Burger</h3>
+        <img src="/static/images/burger.jpeg" alt="Burger">
+        <p>₹90</p>
+        <label>Quantity:</label>
+        <input type="number" class="quantity" min="1" value="1">
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="food" data-name="Pizza" data-price="150">
+        <h3>Pizza</h3>
+        <img src="/static/images/pizza.jpg" alt="Pizza">
+        <p>₹150</p>
+        <label>Quantity:</label>
+        <input type="number" class="quantity" min="1" value="1">
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="food" data-name="Sandwich" data-price="70">
+        <h3>Sandwich</h3>
+        <img src="/static/images/sandwich.jpg" alt="Sandwich">
+        <p>₹70</p>
+        <label>Quantity:</label>
+        <input type="number" class="quantity" min="1" value="1">
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+</div>
+
+<h2>Your Cart</h2>
+
+<div id="cartItems">
+    Your cart is empty.
+</div>
+<p id="backendMessage"></p>
+<button onclick="getMessage()">Check Backend</button>
+
+<button onclick="calculateTotal()">Calculate Total</button>
+
+<h3 id="grandTotal">Grand Total: ₹0</h3>
+<h2>Customer Details</h2>
+
+<form id="orderForm">
+
+    <input type="text" id="customerName"
+    placeholder="Enter your name" required>
+
+    <input type="tel" id="phone"
+    placeholder="Enter phone number" required>
+
+    <button type="submit">Place Order</button>
+
+</form>
+
+<p id="orderMessage"></p>
+
+<p id="message">Welcome to Food Corner!</p>
+
+<button id="orderBtn">Order Now</button>
+<button type="button" onclick="sendOrder()">Send Order</button>
+
+</body>
+</html>
